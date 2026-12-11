@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>J. Kalp Projection Mapper Updates</title><item>
-    <title>Version 1.0.7 Beta</title>
-    <sparkle:version>8</sparkle:version>
-    <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+    <title>Version 1.0.8 Beta</title>
+    <sparkle:version>9</sparkle:version>
+    <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
     <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-    <description>J. Kalp Projection Mapper 1.0.7 Beta</description>
-    <enclosure url="https://github.com/Josiah746/JKalpProjectionMapper/releases/download/v1.0.7-beta/JKalpProjectionMapper-1.0.7.zip" sparkle:edSignature="zqwtKYj3HQoy9YOObXXaEcbyMoeYeWCMajCTbLONTJKyiZmxD4h+Ebk1JdEGMCq3TeKC8fl++Dxf+IzV7wE+AA==" length="1503407" type="application/octet-stream" />
+    <description>J. Kalp Projection Mapper 1.0.8 Beta</description>
+    <enclosure url="https://github.com/Josiah746/JKalpProjectionMapper/releases/download/v1.0.8-beta/JKalpProjectionMapper-1.0.8.zip" sparkle:edSignature="oBIV54Sj7UnfslkPiPO95NW2cTVnJ13NXCJDrjJ7BNXw1WidYfREOcdM0MGwBlREctPFGJDnFP4jtiQH/uBMCA==" length="1511279" type="application/octet-stream" />
   </item></channel>
 </rss>
